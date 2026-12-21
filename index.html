@@ -5,302 +5,60 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tax-Delinquent Property Lists, By County | FrameNest Studio</title>
 <meta name="description" content="Clean county tax-delinquent property lists for US investors: owner, property address, assessed value, amount owed, years delinquent. 10 free rows to check first. $20 for 50 rows.">
-<style>
-:root{
-  --ink:#0B1B2B; --ink-2:#13293D; --bone:#F7F3EA; --bone-2:#FDFBF6;
-  --copper:#B9632E; --copper-2:#9E5226; --gold:#E0AE55;
-  --line:#E4DCCD; --muted:#5E6C79; --ink-soft:#31465A;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bone);color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-0.015em;margin:0}
-p{margin:0 0 1em}
-a{color:var(--copper-2)}
-.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 22px}
-.eyebrow{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--copper);
-  font-weight:600;margin:0 0 14px}
-.muted{color:var(--muted)}
-.small{font-size:14px;line-height:1.55}
-
-/* header */
-header{background:var(--ink);color:var(--bone);border-bottom:3px solid var(--copper)}
-.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
-.brand{font-family:Georgia,serif;font-size:18px;letter-spacing:.01em}
-.brand span{color:var(--gold)}
-.hd a{color:var(--bone);text-decoration:none;font-size:10.5px;letter-spacing:.05em;
-  text-transform:uppercase;border-bottom:1px solid rgba(224,174,85,.5);padding-bottom:2px;white-space:nowrap}
-
-/* hero */
-.hero{background:
-  radial-gradient(1100px 460px at 82% -10%, rgba(224,174,85,.18), transparent 60%),
-  linear-gradient(180deg,#0B1B2B 0%, #102538 100%);
-  color:var(--bone);padding:52px 0 56px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:rgba(247,243,234,.12)}
-.hero .eyebrow{color:var(--gold)}
-.hero h1{font-size:36px;line-height:1.1;margin:0 0 18px;max-width:19ch}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero p{color:#CFDBE3;max-width:56ch;font-size:17px}
-.hero .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:26px}
-.btn{display:inline-block;background:var(--copper);color:#fff;text-decoration:none;font-weight:600;
-  font-size:16px;padding:15px 26px;border-radius:3px;border:0;cursor:pointer;
-  box-shadow:0 6px 18px rgba(185,99,46,.28)}
-.btn:hover{background:var(--copper-2)}
-.btn-ghost{color:#CFDBE3;font-size:14px;text-decoration:none;border-bottom:1px solid rgba(207,219,227,.4);padding-bottom:2px}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(247,243,234,.14)}
-.fact b{display:block;font-family:Georgia,serif;font-size:22px;color:var(--gold);font-weight:400}
-.fact span{font-size:11.5px;letter-spacing:.02em;color:#AFC0CC;display:block}
-</style>
+<meta name="theme-color" content="#0B1B2B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FrameNest Studio">
+<meta property="og:title" content="Tax-Delinquent Property Lists, By County | FrameNest Studio">
+<meta property="og:description" content="Clean county tax-delinquent property lists for US investors: owner, property address, assessed value, amount owed, years delinquent. 10 free rows to check first. $20 for 50 rows.">
+<meta property="og:url" content="https://frameneststudio7-ux.github.io/lead-lists/index.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<style>
-section{padding:56px 0}
-section+section{border-top:1px solid var(--line)}
-h2{font-size:27px;line-height:1.2;margin:0 0 10px;max-width:24ch}
-h3{font-size:19px;margin:0 0 6px}
-.lead{color:var(--ink-soft);max-width:60ch}
-.grid{display:grid;gap:14px;margin-top:26px}
-.fields{grid-template-columns:1fr}
-.field{background:var(--bone-2);border:1px solid var(--line);border-left:3px solid var(--copper);
-  padding:14px 16px;border-radius:2px}
-.field b{display:block;font-size:15px}
-.field span{font-size:13.5px;color:var(--muted);line-height:1.45}
-.tablewrap{margin-top:24px;border:1px solid var(--line);border-radius:3px;overflow-x:auto;background:#fff}
-table{border-collapse:collapse;width:100%;min-width:760px;font-size:13.5px}
-th{background:var(--ink);color:#E8EEF2;text-align:left;font-weight:600;font-size:11.5px;
-  letter-spacing:.07em;text-transform:uppercase;padding:11px 12px;white-space:nowrap}
-td{padding:11px 12px;border-top:1px solid #EFE9DD;white-space:nowrap;color:var(--ink-soft)}
-td.num{font-variant-numeric:tabular-nums;text-align:right}
-tbody tr:nth-child(even){background:#FBF8F1}
-@media (max-width:759px){
-  .tablewrap{overflow:visible}
-  table{min-width:0;width:100%;display:block}
-  thead{display:none}
-  tbody{display:block}
-  tbody tr{display:block;border-top:1px solid var(--line);padding:12px 14px}
-  tbody tr:first-child{border-top:0}
-  td{display:flex;justify-content:space-between;gap:16px;white-space:normal;
-    border:0;padding:4px 0;font-size:13.5px;text-align:right}
-  td:before{content:attr(data-label);font-size:10.5px;letter-spacing:.09em;
-    text-transform:uppercase;color:var(--muted);text-align:left;flex:0 0 42%}
-  td.num{text-align:right}
-}
-.note{margin-top:10px;font-size:12.5px;color:var(--muted)}
-.prices{display:grid;gap:16px;margin-top:26px}
-.price{background:var(--bone-2);border:1px solid var(--line);border-radius:3px;padding:24px}
-.price.best{background:var(--ink);color:var(--bone);border-color:var(--ink)}
-.price .amt{font-family:Georgia,serif;font-size:40px;line-height:1;color:var(--copper)}
-.price.best .amt{color:var(--gold)}
-.price .amt small{font-family:inherit;font-size:14px;color:inherit;opacity:.7;letter-spacing:0}
-.price ul{margin:14px 0 0;padding:0 0 0 18px;font-size:14.5px;line-height:1.7}
-.price.best ul{color:#CFDBE3}
-.tag{display:inline-block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;
-  background:rgba(224,174,85,.16);color:var(--gold);padding:3px 8px;border-radius:2px;margin-bottom:10px}
-.steps{counter-reset:s;margin:24px 0 0;padding:0;list-style:none}
-.steps li{counter-increment:s;position:relative;padding:0 0 18px 44px}
-.steps li:before{content:counter(s);position:absolute;left:0;top:-2px;width:28px;height:28px;
-  border-radius:50%;background:var(--ink);color:var(--gold);font-size:13px;
-  display:flex;align-items:center;justify-content:center;font-weight:600}
-.steps b{display:block;font-size:15.5px}
-.steps span{font-size:14px;color:var(--muted)}
-.callout{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);
-  padding:18px 20px;border-radius:2px;margin-top:26px;font-size:14.5px;color:var(--ink-soft)}
-</style>
-
-<header>
-  <div class="wrap hd">
-    <div class="brand">FrameNest <span>Studio</span></div>
-    <a href="#request">Free sample</a>
+<header class="site">
+  <div class="wrap nav">
+    <div class="brand"><a href="index.html">FrameNest <span>Studio</span></a></div>
+    <nav aria-label="Pages">
+      <ul>
+        <li><a class="navlink" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="navlink" href="sample.html">Sample</a></li>
+        <li><a class="navlink" href="pricing.html">Pricing</a></li>
+        <li><a class="navlink" href="request.html">Request</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
-
+<main id="main">
 <div class="hero">
   <div class="wrap">
     <p class="eyebrow">Tax-delinquent property data &middot; United States</p>
-    <h1>The county’s delinquent parcels. <em>One clean sheet.</em></h1>
-    <p>I read the county tax office and appraisal district files and hand you the properties
-      that are behind on taxes, sorted so you can work them: owner, property address, assessed
-      value, how much is owed, and how long it has been owed.</p>
+    <h1>The county&rsquo;s delinquent parcels. <em>One clean sheet.</em></h1>
+    <p>I read the county tax office and appraisal district files and hand you the properties that
+      are behind on taxes, sorted so you can work them: owner, property address, assessed value,
+      how much is owed, and how long it has been owed.</p>
+    <p class="priceline"><b>$20</b> for 50 rows from one county. <b>$50</b> for 150 rows across
+      three. The first 10 rows are free.</p>
     <div class="cta-row">
-      <a class="btn" href="#request">Get 10 free rows</a>
-      <a class="btn-ghost" href="#sample">See the columns first</a>
-    </div>
-    <div class="facts">
-      <div class="fact"><b>$20</b><span>50 rows, one county</span></div>
-      <div class="fact"><b>10</b><span>free rows before you pay</span></div>
-      <div class="fact"><b>CSV + Sheet</b><span>delivered by email</span></div>
+      <a class="btn" href="request.html">Get 10 free rows</a>
     </div>
   </div>
 </div>
-<section id="what">
-  <div class="wrap">
-    <p class="eyebrow">What is in the file</p>
-    <h2>The columns you need, and nothing else.</h2>
-    <p class="lead">Everything comes from public county records: the tax collector's delinquent
-      list, the assessor's parcel file, and the appraisal district. I merge them on the parcel
-      number so one row is one property, not three half-rows you have to stitch together.</p>
-    <div class="grid fields">
-      <div class="field"><b>County and state</b><span>The county the parcel sits in, and the state, so you can sort across a market.</span></div>
-      <div class="field"><b>Owner name</b><span>The name on the county's own record, exactly as filed. Mailing address included where the county publishes it.</span></div>
-      <div class="field"><b>Property address</b><span>Street, city, ZIP. This is the address of the property itself, not the owner's mailbox.</span></div>
-      <div class="field"><b>Parcel / APN</b><span>The county's parcel number, so you or your title company can pull the full record in one search.</span></div>
-      <div class="field"><b>Assessed value</b><span>The county's assessed or market value for the parcel, as published for the current tax year.</span></div>
-      <div class="field"><b>Amount owed</b><span>Total delinquent tax and the year the delinquency started, so a three-year-old debt does not look like last month's.</span></div>
-      <div class="field"><b>Years delinquent</b><span>A number you can sort on. Filter to two years and up if you want properties closer to a tax sale.</span></div>
-      <div class="field"><b>Source line</b><span>Which county file each row came from, and the date it was pulled. If a figure looks off, you know where to check it.</span></div>
-    </div>
-    <div class="callout"><strong>Where the data comes from.</strong> County tax offices publish
-      delinquent lists because state law makes them publish: Ohio requires it under ORC 5721.03,
-      Texas counties post theirs through the tax office and appraisal district, Arizona counties
-      through the treasurer. I read those public files. Nothing here is scraped from a paid
-      database or copied from another list seller.</div>
-  </div>
-</section>
 
-<section id="sample">
+<section>
   <div class="wrap">
-    <p class="eyebrow">Data quality</p>
-    <h2>What a row looks like.</h2>
-    <p class="lead">Four rows in the exact shape you receive them. Owner names are shortened and
-      street numbers rounded here, on the public page, out of courtesy to the people on the list.
-      Your free sample has the full record.</p>
-    <div class="tablewrap">
-      <table>
-        <thead><tr>
-          <th>County, State</th><th>Owner</th><th>Property address</th><th>APN</th>
-          <th>Assessed value</th><th>Amount owed</th><th>Years delinquent</th>
-        </tr></thead>
-        <tbody>
-          <tr><td data-label="County">Cuyahoga, OH</td><td data-label="Owner">J. R******</td><td data-label="Property address">34** W 41st St, Cleveland 44113</td><td data-label="APN">004-12-0**</td><td data-label="Assessed value" class="num">$68,400</td><td data-label="Amount owed" class="num">$6,210</td><td data-label="Years delinquent" class="num">3</td></tr>
-          <tr><td data-label="County">Cuyahoga, OH</td><td data-label="Owner">M. &amp; L. T****</td><td data-label="Property address">12*** Marlowe Ave, Lakewood 44107</td><td data-label="APN">315-09-1**</td><td data-label="Assessed value" class="num">$121,900</td><td data-label="Amount owed" class="num">$2,845</td><td data-label="Years delinquent" class="num">2</td></tr>
-          <tr><td data-label="County">Maricopa, AZ</td><td data-label="Owner">A. B*******</td><td data-label="Property address">44** E Palm Ln, Phoenix 85008</td><td data-label="APN">123-45-678</td><td data-label="Assessed value" class="num">$214,300</td><td data-label="Amount owed" class="num">$4,190</td><td data-label="Years delinquent" class="num">2</td></tr>
-          <tr><td data-label="County">Dallas, TX</td><td data-label="Owner">R. D*****</td><td data-label="Property address">27** S Beckley Ave, Dallas 75224</td><td data-label="APN">0000-1234-5</td><td data-label="Assessed value" class="num">$96,750</td><td data-label="Amount owed" class="num">$11,380</td><td data-label="Years delinquent" class="num">4</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note">Illustrative rows, showing the columns and format you receive. The rows in your
-      free sample are real county records, pulled from the county file on the date shown in the
-      source line.</p>
-  </div>
-</section>
-<section id="pricing">
-  <div class="wrap">
-    <p class="eyebrow">Pricing</p>
-    <h2>One sheet, one price. No subscription.</h2>
-    <p class="lead">You are buying rows you will actually call, not access to a portal you have to
-      learn. County list vendors charge $27 to $39 for a whole-county raw file you still have to
-      filter yourself. A 50-row sheet from me is $20, already filtered to your buy box.</p>
-    <div class="prices">
-      <div class="price">
-        <div class="tag">One county</div>
-        <div class="amt">$20 <small>/ 50 rows</small></div>
-        <h3 style="margin-top:14px">Single county sheet</h3>
-        <ul>
-          <li>50 delinquent properties, one county</li>
-          <li>Filtered by your buy box: ZIP, years delinquent, amount owed, out-of-state owner</li>
-          <li>Delivered as CSV and a Google Sheet link</li>
-          <li>Source line and pull date on every row</li>
-        </ul>
-      </div>
-      <div class="price best">
-        <div class="tag">Three counties</div>
-        <div class="amt">$50 <small>/ 150 rows</small></div>
-        <h3 style="margin-top:14px">Three-county pack</h3>
-        <ul>
-          <li>50 rows from each of three counties, or 150 from one</li>
-          <li>Same filters, applied per county</li>
-          <li>Useful when you are testing which market you want to work</li>
-          <li>CSV and Sheet, one delivery</li>
-        </ul>
-      </div>
-    </div>
-    <p class="note">The 10-row sample is free and always will be. You pay only after you have seen
-      it, and only if you want more rows. If a county's file is a mess or does not publish what you
-      need, I will tell you before you pay.</p>
-  </div>
-</section>
-
-<section id="how">
-  <div class="wrap">
-    <p class="eyebrow">How it works</p>
-    <h2>Three steps, and the first one is free.</h2>
-    <ol class="steps">
-      <li><b>Tell me the county and your filter</b><span>County and state, and what you buy: homes under a price, owners out of state, three years behind, whatever your list needs.</span></li>
-      <li><b>I send 10 rows to check</b><span>Real records from that county's current file, in the same columns as the paid sheet. I pull them myself and reply from my own inbox.</span></li>
-      <li><b>You buy the 50-row sheet if it is good</b><span>$20. I send the CSV and the Sheet link. No subscription, no account to create.</span></li>
-    </ol>
-    <div class="callout"><strong>Who this is for.</strong> Fix-and-flip buyers, buy-and-hold
-      landlords, wholesalers building a motivated-seller list, and agents farming a county. If you
-      need phone numbers and skip tracing, I do not sell that; this is the county record, clean and
-      sorted.</div>
-  </div>
-</section>
-
-<section id="limits">
-  <div class="wrap">
-    <p class="eyebrow">Read this before you buy</p>
-    <h2>What this data is, and what it is not.</h2>
-    <p class="lead">County files change every day, and counties make mistakes. Treat every row as a
-      lead to verify, not a fact to rely on.</p>
-    <div class="grid fields">
-      <div class="field"><b>Verify before you rely on it</b><span>Confirm the balance, the owner and the legal description with the county or your title company before you make an offer, mail anything, or spend money on a deal.</span></div>
-      <div class="field"><b>Public record, not a credit file</b><span>No Social Security numbers, no credit data, no phone numbers. Owner names and mailing addresses are the ones the county publishes.</span></div>
-      <div class="field"><b>Not legal, tax or investment advice</b><span>Tax-sale and foreclosure rules differ by state and county. Check your state's rules with a professional.</span></div>
-      <div class="field"><b>No promise of results</b><span>I sell the data. Whether a property turns into a deal depends on the owner, the title and you.</span></div>
-    </div>
-  </div>
-</section>
-<section id="request">
-  <div class="wrap">
-    <p class="eyebrow">Free sample</p>
-    <h2>Request 10 rows from your county.</h2>
-    <p class="lead">Fill this in and your email app opens with the request written, addressed to
-      framenest.studio7@gmail.com. Send it and I will pull the rows. No account, no card, no
-      call. If your county does not publish a usable delinquent file, I will tell you that
-      instead of sending you a thin list.</p>
-    <form id="sampleForm" novalidate>
-      <div class="frow">
-        <label for="name">Your name</label>
-        <input id="name" name="name" type="text" autocomplete="name" placeholder="First and last" required>
-      </div>
-      <div class="frow">
-        <label for="email">Email</label>
-        <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@company.com" required>
-      </div>
-      <div class="frow">
-        <label for="county">County and state</label>
-        <input id="county" name="county" type="text" placeholder="e.g. Cuyahoga County, OH" required>
-      </div>
-      <div class="frow">
-        <label for="buyer">What you do</label>
-        <select id="buyer" name="buyer">
-          <option>Fix and flip</option>
-          <option>Buy and hold rental</option>
-          <option>Wholesale</option>
-          <option>Agent farming a county</option>
-          <option>Something else</option>
-        </select>
-      </div>
-      <div class="frow">
-        <label for="notes">Your filter <span class="muted">(optional)</span></label>
-        <textarea id="notes" name="notes" rows="3" placeholder="e.g. homes under $120k, two or more years delinquent, owner lives out of state"></textarea>
-      </div>
-      <button class="btn" type="submit">Request free sample</button>
-      <p class="note" id="formNote">This opens your own email app. Nothing is sent until you press send there.</p>
-    </form>
-    <div id="fallback" hidden>
-      <div class="callout">
-        <strong>If your email app did not open</strong>, copy the request below and send it to
-        <a href="mailto:framenest.studio7@gmail.com">framenest.studio7@gmail.com</a>.
-        <pre id="fallbackText"></pre>
-        <button class="btn-copy" type="button" id="copyBtn">Copy request</button>
-      </div>
+    <p class="lead">Built for fix-and-flip buyers, buy-and-hold landlords, wholesalers building a
+      motivated-seller list, and agents farming a county. If you need phone numbers and skip
+      tracing, I do not sell that; this is the county record, clean and sorted.</p>
+    <div class="nextcards">
+      <a class="ncard" href="sample.html"><span class="txt"><b>What a row looks like</b><span>The columns, and four rows in the exact shape you receive them.</span></span><span class="ar" aria-hidden="true">&rarr;</span></a>
+      <a class="ncard" href="pricing.html"><span class="txt"><b>What it costs</b><span>$20 for one county, $50 for three. No subscription.</span></span><span class="ar" aria-hidden="true">&rarr;</span></a>
+      <a class="ncard" href="request.html"><span class="txt"><b>Request the free 10 rows</b><span>County and filter, and I pull them from the current file.</span></span><span class="ar" aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap">
     <div class="fnote">
@@ -315,93 +73,10 @@ tbody tr:nth-child(even){background:#FBF8F1}
         <span style="color:#7E93A2">&copy; 2026 FrameNest Studio</span>
       </div>
     </div>
+    <nav class="fnav" aria-label="Pages">
+      <a href="index.html" aria-current="page">Home</a> <a href="sample.html">Sample</a> <a href="pricing.html">Pricing</a> <a href="request.html">Request</a>
+    </nav>
   </div>
 </footer>
-
-<style>
-form{max-width:560px;margin-top:26px}
-.frow{margin-bottom:14px}
-label{display:block;font-size:13px;font-weight:600;letter-spacing:.02em;margin-bottom:6px}
-input,select,textarea{width:100%;font-family:inherit;font-size:16px;color:var(--ink);
-  background:#fff;border:1px solid #D9D1C1;border-radius:2px;padding:12px 13px;line-height:1.4}
-input:focus,select:focus,textarea:focus{outline:2px solid rgba(185,99,46,.35);outline-offset:1px}
-textarea{resize:vertical}
-form .btn{width:100%;margin-top:6px}
-pre{white-space:pre-wrap;word-break:break-word;background:var(--bone);border:1px solid var(--line);
-  padding:12px;border-radius:2px;font-size:13px;line-height:1.5;margin:12px 0 10px;max-height:260px;overflow:auto}
-.btn-copy{background:var(--ink);color:var(--bone);border:0;border-radius:2px;padding:10px 16px;
-  font-size:14px;font-weight:600;cursor:pointer}
-footer{background:var(--ink);color:var(--bone);padding:34px 0;margin-top:0}
-footer a{color:var(--gold);text-decoration:none}
-.fnote{display:flex;flex-wrap:wrap;justify-content:space-between;gap:22px;font-size:13.5px}
-@media (min-width:760px){
-  body{font-size:17.5px}
-  .hero{padding:72px 0 76px}
-  .hero h1{font-size:54px}
-  h2{font-size:34px}
-  section{padding:76px 0}
-  .fields{grid-template-columns:1fr 1fr}
-  .prices{grid-template-columns:1fr 1fr;align-items:start}
-  .price{padding:28px}
-  form .btn{width:auto}
-}
-</style>
-<script>
-(function(){
-  var TO = "framenest.studio7@gmail.com";
-  function buildMailto(d){
-    var subj = "Free sample request - " + (d.county || "county");
-    var body = "Hi,\n\nI would like 10 free rows from " + (d.county || "") + ".\n\n"
-      + "Name: " + (d.name || "") + "\n"
-      + "Email: " + (d.email || "") + "\n"
-      + "Buyer type: " + (d.buyer || "") + "\n"
-      + "Filter I use: " + (d.notes || "no filter, show me a mix") + "\n\n"
-      + "Thanks,\n" + (d.name || "");
-    return "mailto:" + TO + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body);
-  }
-  window.__buildMailto = buildMailto;
-
-  var form = document.getElementById("sampleForm");
-  var fallback = document.getElementById("fallback");
-  var fbText = document.getElementById("fallbackText");
-  var note = document.getElementById("formNote");
-
-  form.addEventListener("submit", function(e){
-    e.preventDefault();
-    var d = {
-      name: form.name.value.trim(),
-      email: form.email.value.trim(),
-      county: form.county.value.trim(),
-      buyer: form.buyer.value,
-      notes: form.notes.value.trim()
-    };
-    if(!d.name || !d.county || !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(d.email)){
-      note.textContent = "Please add your name, a valid email, and the county you want.";
-      note.style.color = "#9E5226";
-      return;
-    }
-    note.textContent = "Opening your email app with the request ready to send.";
-    note.style.color = "";
-    var url = buildMailto(d);
-    form.setAttribute("data-mailto", url);
-    fbText.textContent = "To: " + TO + "\n\n" + decodeURIComponent(url.split("&body=")[1]);
-    fallback.hidden = false;
-    window.location.href = url;
-  });
-
-  document.getElementById("copyBtn").addEventListener("click", function(){
-    var t = fbText.textContent;
-    var btn = this;
-    function done(){ btn.textContent = "Copied"; setTimeout(function(){ btn.textContent = "Copy request"; }, 1800); }
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(t).then(done, function(){});
-    } else {
-      var r = document.createRange(); r.selectNodeContents(fbText);
-      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
-      try{ document.execCommand("copy"); done(); }catch(err){}
-    }
-  });
-})();
-</script>
 </body>
 </html>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request 10 Free Rows From Your County | FrameNest Studio</title>
+<meta name="description" content="Request 10 free rows from your county's current tax-delinquent file. Tell me the county and your buy box and I pull the rows myself. No account, no card.">
+<meta name="theme-color" content="#0B1B2B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FrameNest Studio">
+<meta property="og:title" content="Request 10 Free Rows From Your County | FrameNest Studio">
+<meta property="og:description" content="Request 10 free rows from your county's current tax-delinquent file. Tell me the county and your buy box and I pull the rows myself. No account, no card.">
+<meta property="og:url" content="https://frameneststudio7-ux.github.io/lead-lists/request.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <div class="brand"><a href="index.html">FrameNest <span>Studio</span></a></div>
+    <nav aria-label="Pages">
+      <ul>
+        <li><a class="navlink" href="index.html">Home</a></li>
+        <li><a class="navlink" href="sample.html">Sample</a></li>
+        <li><a class="navlink" href="pricing.html">Pricing</a></li>
+        <li><a class="navlink" href="request.html" aria-current="page">Request</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="pagehead">
+  <div class="wrap">
+    <p class="eyebrow">Page 4 of 4 &middot; Free sample</p>
+    <h1>Request 10 rows from your county.</h1>
+    <p class="lead">Fill this in and your email app opens with the request written, addressed to
+      framenest.studio7@gmail.com. Send it and I will pull the rows. No account, no card, no
+      call. If your county does not publish a usable delinquent file, I will tell you that
+      instead of sending you a thin list.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap reqgrid">
+    <form id="sampleForm" novalidate>
+      <div class="frow">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="First and last" required>
+      </div>
+      <div class="frow">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@company.com" required>
+      </div>
+      <div class="frow">
+        <label for="county">County and state</label>
+        <input id="county" name="county" type="text" placeholder="e.g. Cuyahoga County, OH" required>
+      </div>
+      <div class="frow">
+        <label for="buyer">What you do</label>
+        <select id="buyer" name="buyer">
+          <option>Fix and flip</option>
+          <option>Buy and hold rental</option>
+          <option>Wholesale</option>
+          <option>Agent farming a county</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="frow">
+        <label for="notes">Your filter <span class="muted">(optional)</span></label>
+        <textarea id="notes" name="notes" rows="3" placeholder="e.g. homes under $120k, two or more years delinquent, owner lives out of state"></textarea>
+      </div>
+      <button class="btn" type="submit">Request free sample</button>
+      <p class="note" id="formNote">This opens your own email app. Nothing is sent until you press send there.</p>
+    </form>
+    <div id="fallback" hidden>
+      <div class="callout">
+        <strong>If your email app did not open</strong>, copy the request below and send it to
+        <a href="mailto:framenest.studio7@gmail.com">framenest.studio7@gmail.com</a>.
+        <pre id="fallbackText"></pre>
+        <button class="btn-copy" type="button" id="copyBtn">Copy request</button>
+      </div>
+    </div>
+    <aside class="reqside">
+      <p class="eyebrow">What you get</p>
+      <ul class="cols">
+        <li><b>10 rows, free</b><span>Pulled from that county&rsquo;s current file.</span></li>
+        <li><b>The same columns</b><span>Owner, property address, APN, value, amount owed, years.</span></li>
+        <li><b>No card, no account</b><span>You pay only if you want the 50-row sheet after.</span></li>
+      </ul>
+      <p class="small muted" style="margin-top:12px">Requests go to
+        <a href="mailto:framenest.studio7@gmail.com">framenest.studio7@gmail.com</a>. I answer them myself.</p>
+    </aside>
+    <div class="pagenav">
+      <a href="pricing.html">&larr; Pricing</a>
+      <a href="index.html">Back to the start &rarr;</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fnote">
+      <div>
+        <div class="brand" style="font-size:16px">FrameNest <span>Studio</span></div>
+        <p class="small" style="margin-top:8px;color:#AFC0CC">Property lead lists built from public
+          county records.<br>Kumhari, Chhattisgarh 490042, India</p>
+      </div>
+      <div class="small" style="color:#AFC0CC">
+        <a href="mailto:framenest.studio7@gmail.com">framenest.studio7@gmail.com</a><br>
+        We answer every request ourselves.<br>
+        <span style="color:#7E93A2">&copy; 2026 FrameNest Studio</span>
+      </div>
+    </div>
+    <nav class="fnav" aria-label="Pages">
+      <a href="index.html">Home</a> <a href="sample.html">Sample</a> <a href="pricing.html">Pricing</a> <a href="request.html" aria-current="page">Request</a>
+    </nav>
+  </div>
+</footer>
+<script>
+(function(){
+  var TO = "framenest.studio7@gmail.com";
+  function buildMailto(d){
+    var subj = "Free sample request - " + (d.county || "county");
+    var body = "Hi,\n\nI would like 10 free rows from " + (d.county || "") + ".\n\n"
+      + "Name: " + (d.name || "") + "\n"
+      + "Email: " + (d.email || "") + "\n"
+      + "Buyer type: " + (d.buyer || "") + "\n"
+      + "Filter I use: " + (d.notes || "no filter, show me a mix") + "\n\n"
+      + "Thanks,\n" + (d.name || "");
+    return "mailto:" + TO + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body);
+  }
+  window.__buildMailto = buildMailto;
+
+  var form = document.getElementById("sampleForm");
+  var fallback = document.getElementById("fallback");
+  var fbText = document.getElementById("fallbackText");
+  var note = document.getElementById("formNote");
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var d = {
+      name: form.name.value.trim(),
+      email: form.email.value.trim(),
+      county: form.county.value.trim(),
+      buyer: form.buyer.value,
+      notes: form.notes.value.trim()
+    };
+    if(!d.name || !d.county || !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(d.email)){
+      note.textContent = "Please add your name, a valid email, and the county you want.";
+      note.style.color = "#9E5226";
+      return;
+    }
+    note.textContent = "Opening your email app with the request ready to send.";
+    note.style.color = "";
+    var url = buildMailto(d);
+    form.setAttribute("data-mailto", url);
+    fbText.textContent = "To: " + TO + "\n\n" + decodeURIComponent(url.split("&body=")[1]);
+    fallback.hidden = false;
+    window.location.href = url;
+  });
+
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    var t = fbText.textContent;
+    var btn = this;
+    function done(){ btn.textContent = "Copied"; setTimeout(function(){ btn.textContent = "Copy request"; }, 1800); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).then(done, function(){});
+    } else {
+      var r = document.createRange(); r.selectNodeContents(fbText);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      try{ document.execCommand("copy"); done(); }catch(err){}
+    }
+  });
+})();
+</script>
+</body>
+</html>

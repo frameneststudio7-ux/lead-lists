@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FrameNest Studio">
+  <rect width="64" height="64" rx="6" fill="#0B1B2B"/>
+  <path d="M14 16h13.5v5.6h-7.4v7.1h6.6v5.6h-6.6V46H14z" fill="#E0AE55"/>
+  <path d="M32.4 16h5.8l6.2 17.6L50 16h5.6L45.9 46h-5.4z" fill="#E0AE55" transform="translate(-2.2 0)"/>
+  <path d="M46 40.5h4.2V46H46z" fill="#B9632E"/>
+</svg>

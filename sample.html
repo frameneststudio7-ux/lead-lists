@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Rows and Columns | FrameNest Studio Lead Lists</title>
+<meta name="description" content="The columns in a FrameNest county tax-delinquent lead sheet and four illustrative rows showing the exact format: owner, property address, APN, assessed value, amount owed, years delinquent.">
+<meta name="theme-color" content="#0B1B2B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FrameNest Studio">
+<meta property="og:title" content="Sample Rows and Columns | FrameNest Studio Lead Lists">
+<meta property="og:description" content="The columns in a FrameNest county tax-delinquent lead sheet and four illustrative rows showing the exact format: owner, property address, APN, assessed value, amount owed, years delinquent.">
+<meta property="og:url" content="https://frameneststudio7-ux.github.io/lead-lists/sample.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <div class="brand"><a href="index.html">FrameNest <span>Studio</span></a></div>
+    <nav aria-label="Pages">
+      <ul>
+        <li><a class="navlink" href="index.html">Home</a></li>
+        <li><a class="navlink" href="sample.html" aria-current="page">Sample</a></li>
+        <li><a class="navlink" href="pricing.html">Pricing</a></li>
+        <li><a class="navlink" href="request.html">Request</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="pagehead">
+  <div class="wrap">
+    <p class="eyebrow">Page 2 of 4 &middot; Data quality</p>
+    <h1>What a row looks like.</h1>
+    <p class="lead">Four rows in the exact shape you receive them. Owner names are shortened and
+      street numbers rounded here, on the public page, out of courtesy to the people on the list.
+      Your free sample has the full record.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="tablewrap">
+      <table>
+        <thead><tr>
+          <th>County, State</th><th>Owner</th><th>Property address</th><th>APN</th>
+          <th>Assessed value</th><th>Amount owed</th><th>Years delinquent</th>
+        </tr></thead>
+        <tbody>
+          <tr><td data-label="County">Cuyahoga, OH</td><td data-label="Owner">J. R******</td><td data-label="Address">34** W 41st St, Cleveland 44113</td><td data-label="APN">004-12-0**</td><td data-label="Assessed" class="num">$68,400</td><td data-label="Amount owed" class="num">$6,210</td><td data-label="Years" class="num">3</td></tr>
+          <tr><td data-label="County">Cuyahoga, OH</td><td data-label="Owner">M. &amp; L. T****</td><td data-label="Address">12*** Marlowe Ave, Lakewood 44107</td><td data-label="APN">315-09-1**</td><td data-label="Assessed" class="num">$121,900</td><td data-label="Amount owed" class="num">$2,845</td><td data-label="Years" class="num">2</td></tr>
+          <tr><td data-label="County">Maricopa, AZ</td><td data-label="Owner">A. B*******</td><td data-label="Address">44** E Palm Ln, Phoenix 85008</td><td data-label="APN">123-45-678</td><td data-label="Assessed" class="num">$214,300</td><td data-label="Amount owed" class="num">$4,190</td><td data-label="Years" class="num">2</td></tr>
+          <tr><td data-label="County">Dallas, TX</td><td data-label="Owner">R. D*****</td><td data-label="Address">27** S Beckley Ave, Dallas 75224</td><td data-label="APN">0000-1234-5</td><td data-label="Assessed" class="num">$96,750</td><td data-label="Amount owed" class="num">$11,380</td><td data-label="Years" class="num">4</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Illustrative rows, showing the columns and format you receive. The rows in your
+      free sample are real county records, pulled from the county file on the date shown in the
+      source line.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The columns you need, and nothing else.</h2>
+    <p class="lead">Everything comes from public county records: the tax collector&rsquo;s delinquent
+      list, the assessor&rsquo;s parcel file, and the appraisal district. I merge them on the parcel
+      number so one row is one property, not three half-rows you have to stitch together.</p>
+    <ul class="cols">
+      <li><b>County and state</b><span>The county the parcel sits in, and the state, so you can sort across a market.</span></li>
+      <li><b>Owner name</b><span>The name on the county&rsquo;s own record, exactly as filed. Mailing address included where the county publishes it.</span></li>
+      <li><b>Property address</b><span>Street, city, ZIP. This is the address of the property itself, not the owner&rsquo;s mailbox.</span></li>
+      <li><b>Parcel / APN</b><span>The county&rsquo;s parcel number, so you or your title company can pull the full record in one search.</span></li>
+      <li><b>Assessed value</b><span>The county&rsquo;s assessed or market value for the parcel, as published for the current tax year.</span></li>
+      <li><b>Amount owed</b><span>Total delinquent tax and the year the delinquency started, so a three-year-old debt does not look like last month&rsquo;s.</span></li>
+      <li><b>Years delinquent</b><span>A number you can sort on. Filter to two years and up if you want properties closer to a tax sale.</span></li>
+      <li><b>Source line</b><span>Which county file each row came from, and the date it was pulled. If a figure looks off, you know where to check it.</span></li>
+    </ul>
+    <div class="callout"><strong>Where the data comes from.</strong> County tax offices publish
+      delinquent lists because state law makes them publish: Ohio requires it under ORC 5721.03,
+      Texas counties post theirs through the tax office and appraisal district, Arizona counties
+      through the treasurer. I read those public files. Nothing here is scraped from a paid
+      database or copied from another list seller.</div>
+    <div class="pagenav">
+      <a href="index.html">&larr; Start</a>
+      <a href="pricing.html">Pricing &rarr;</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fnote">
+      <div>
+        <div class="brand" style="font-size:16px">FrameNest <span>Studio</span></div>
+        <p class="small" style="margin-top:8px;color:#AFC0CC">Property lead lists built from public
+          county records.<br>Kumhari, Chhattisgarh 490042, India</p>
+      </div>
+      <div class="small" style="color:#AFC0CC">
+        <a href="mailto:framenest.studio7@gmail.com">framenest.studio7@gmail.com</a><br>
+        We answer every request ourselves.<br>
+        <span style="color:#7E93A2">&copy; 2026 FrameNest Studio</span>
+      </div>
+    </div>
+    <nav class="fnav" aria-label="Pages">
+      <a href="index.html">Home</a> <a href="sample.html" aria-current="page">Sample</a> <a href="pricing.html">Pricing</a> <a href="request.html">Request</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
